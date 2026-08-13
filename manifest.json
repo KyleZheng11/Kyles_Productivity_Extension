@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "AntiBrainRot",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["css/blocker.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "Popup.html",
+    "default_title": "Anti Brain Rot by Kyle"
+  }
+}

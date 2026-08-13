@@ -1,0 +1,4 @@
+ytd-rich-shelf-renderer,
+ytd-guide-entry-renderer:has(a[title*="Shorts"]) {
+  display: none !important;
+}
